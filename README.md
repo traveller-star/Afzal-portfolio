@@ -1,2 +1,1 @@
-# Afzal-portfolio
-personal portfolio website in single pge 
+https://afzal-portfolio-8itc.netlify.app/
