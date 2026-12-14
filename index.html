@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Afzal | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">AFZAL<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact" class="nav-contact">Let's Talk</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+        <p class="eyebrow">
+            <span class="status-dot"></span>
+            AVAILABLE FOR OPPORTUNITIES
+        </p>
+
+        <h1>
+            Hello, I'm<br>
+            <span class="gold-text">Afzal.</span>
+        </h1>
+
+        <h2>
+            I'm a <span id="typing"></span><span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+            A Computer Science Engineering student passionate
+            about building innovative applications, exploring
+            Artificial Intelligence and creating modern web experiences.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-gold">
+                Explore My Work <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <a href="assets/resume.pdf" download class="btn btn-outline">
+                Download Resume <i data-lucide="download"></i>
+            </a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                <i data-lucide="github"></i>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                <i data-lucide="linkedin"></i>
+            </a>
+
+            <a href="mailto:yourmail@example.com" aria-label="Email">
+                <i data-lucide="mail"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image reveal">
+        <div class="image-border">
+            <img src="assets/profile.jpg"
+                 alt="Afzal - Profile photograph">
+        </div>
+
+        <div class="image-label">
+            <span class="gold-text">CSE</span>
+            <span>Student & Developer</span>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <i data-lucide="arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about" id="about">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gold-text">Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-text reveal">
+            <h3>Turning Ideas Into Digital Experiences.</h3>
+
+            <p>
+                I'm Afzal, a Bachelor of Engineering student
+                specializing in Computer Science and Engineering.
+            </p>
+
+            <p>
+                I'm interested in software development,
+                full-stack web development, Artificial Intelligence
+                and emerging technologies.
+            </p>
+
+            <p>
+                I enjoy learning new programming languages,
+                developing practical projects and finding
+                creative solutions to real-world problems.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Let's work together <i data-lucide="arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="about-cards reveal">
+
+            <div class="info-card">
+                <i data-lucide="graduation-cap"></i>
+                <h4>Education</h4>
+                <p>B.E. Computer Science</p>
+            </div>
+
+            <div class="info-card">
+                <i data-lucide="code-2"></i>
+                <h4>Interests</h4>
+                <p>Software & AI Development</p>
+            </div>
+
+            <div class="info-card">
+                <i data-lucide="lightbulb"></i>
+                <h4>Approach</h4>
+                <p>Learn, Build & Improve</p>
+            </div>
+
+            <div class="info-card">
+                <i data-lucide="target"></i>
+                <h4>Goal</h4>
+                <p>Become a Full-Stack Developer</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="section skills" id="skills">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">MY EXPERTISE</p>
+        <h2>Technical <span class="gold-text">Skills</span></h2>
+        <p class="section-description">
+            Technologies and tools I'm learning and working with.
+        </p>
+    </div>
+
+    <div class="skills-grid reveal">
+
+        <div class="skill">
+            <i data-lucide="code"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="coffee"></i>
+            <h3>Java</h3>
+            <p>OOP & Development</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="globe"></i>
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="palette"></i>
+            <h3>CSS</h3>
+            <p>Web Design</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="braces"></i>
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="database"></i>
+            <h3>MySQL</h3>
+            <p>Database Basics</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="git-branch"></i>
+            <h3>Git & GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+        <div class="skill">
+            <i data-lucide="brain"></i>
+            <h3>AI & ML</h3>
+            <p>Learning & Exploration</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="section projects" id="projects">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">MY RECENT WORK</p>
+        <h2>Featured <span class="gold-text">Projects</span></h2>
+        <p class="section-description">
+            Some of my academic and development projects.
+        </p>
+    </div>
+
+    <div class="project-grid">
+
+        <article class="project-card reveal">
+            <div class="project-number">01 / AI</div>
+            <div class="project-icon">
+                <i data-lucide="brain-circuit"></i>
+            </div>
+
+            <h3>AI Smart Learning System</h3>
+
+            <p>
+                An intelligent learning platform featuring
+                student dashboards, interactive quizzes
+                and an AI chatbot.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#contact" class="project-link">
+                Know More <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="project-card reveal">
+            <div class="project-number">02 / BLOCKCHAIN</div>
+            <div class="project-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+
+            <h3>Blockchain Certificate Verification</h3>
+
+            <p>
+                A digital certificate verification concept
+                designed to improve document authenticity
+                and prevent fraudulent certificates.
+            </p>
+
+            <div class="tags">
+                <span>Blockchain</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#contact" class="project-link">
+                Know More <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="project-card reveal">
+            <div class="project-number">03 / APPLICATION</div>
+            <div class="project-icon">
+                <i data-lucide="search"></i>
+            </div>
+
+            <h3>AI Lost & Found System</h3>
+
+            <p>
+                An application concept that helps users report
+                lost belongings and discover matching found
+                items through intelligent search.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>AI</span>
+                <span>Web</span>
+                <span>Android</span>
+            </div>
+
+            <a href="#contact" class="project-link">
+                Know More <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section class="section education" id="education">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>My <span class="gold-text">Education</span></h2>
+    </div>
+
+    <div class="timeline reveal">
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <span class="timeline-date">2024 – 2028</span>
+                <h3>Bachelor of Engineering</h3>
+                <h4>Computer Science and Engineering</h4>
+                <p>
+                    Currently pursuing B.E. in Computer Science
+                    and Engineering.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <span class="timeline-date">Previous Education</span>
+                <h3>Higher Secondary Education</h3>
+                <p>
+                    Add your school name, board and passing year here.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="section contact" id="contact">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's Start a <span class="gold-text">Conversation</span></h2>
+
+        <p class="section-description">
+            Have an opportunity, project idea or question?
+            I'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info reveal">
+
+            <div class="contact-item">
+                <i data-lucide="mail"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>yourmail@example.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i data-lucide="map-pin"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Tamil Nadu, India</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i data-lucide="github"></i>
+                <div>
+                    <h4>GitHub</h4>
+                    <p>github.com/yourusername</p>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="text" id="subject"
+                   placeholder="Subject" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn btn-gold">
+                Send Message <i data-lucide="send"></i>
+            </button>
+
+            <p id="formStatus"></p>
+
+        </form>
+    </div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo">AFZAL<span>.</span></a>
+
+    <p>Designed & Developed with passion.</p>
+
+    <p class="copyright">
+        © <span id="year"></span> Afzal. All Rights Reserved.
+    </p>
+
+    <a href="#home" class="back-top">
+        Back to Top <i data-lucide="arrow-up"></i>
+    </a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
